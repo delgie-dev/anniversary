@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy 2nd Anniversary, Strong Woman ❤️</title>
+<meta name="theme-color" content="#ffe9ee">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Playfair+Display:ital,wght@0,500;1,400&family=Nunito:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+<div id="loader"><span class="beat">❤</span></div>
+<div id="hearts" aria-hidden="true"></div>
+<button id="music" aria-label="Play music" title="Play / pause music">♪</button>
+
+<section id="welcome">
+  <p class="eyebrow">for you, from Reginald</p>
+  <h1 id="wTitle"></h1>
+  <p class="sub">I made something special for you…</p>
+  <button id="open" class="btn">Open Your Surprise 💌</button>
+</section>
+
+<main id="main" hidden>
+  <section id="special" class="sec center">
+    <p class="eyebrow">Our 2nd Anniversary</p>
+    <h2 id="sTitle"></h2>
+    <div class="date" id="dateBig"></div>
+    <p class="msg" id="sMsg"></p>
+    <div class="counter" id="counter"></div>
+    <p class="small">and counting, every second with you</p>
+  </section>
+
+  <section id="timeline" class="sec">
+    <h2 class="center">Two Years of Us</h2>
+    <ol class="tl" id="tl"></ol>
+  </section>
+
+  <section id="gallery" class="sec wide">
+    <h2 class="center">A Little Love Gallery</h2>
+    <p class="small center">tap any photo to see it bigger</p>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section id="reasons" class="sec wide">
+    <h2 class="center">10 Reasons Why I Love You</h2>
+    <p class="small center">tap a card, Strong Woman</p>
+    <div class="cards" id="cards"></div>
+  </section>
+
+  <section id="letter" class="sec center">
+    <h2>A Letter From My Heart 💌</h2>
+    <p class="small">tap the envelope</p>
+    <div class="env" id="env" role="button" tabindex="0" aria-label="Open the letter">
+      <div class="paper"><div class="ptxt" id="ltxt"></div></div>
+      <div class="flap"></div><div class="front"></div><div class="seal">❤</div>
+    </div>
+  </section>
+
+  <section id="future" class="sec center">
+    <h2>There’s Still So Much Ahead of Us…</h2>
+    <div class="fut" id="fut"></div>
+    <p class="big" id="futEnd"></p>
+  </section>
+
+  <section id="final" class="sec center">
+    <p class="eyebrow">One Last Thing, My Love…</p>
+    <p class="msg" id="fMsg"></p>
+    <div class="bigheart" id="bigHeart" role="button" tabindex="0" aria-label="Heart">❤</div>
+    <h2 id="iLove"></h2>
+    <p class="sign" id="sign"></p>
+  </section>
+</main>
+
+<div id="lb" hidden>
+  <button id="lbX" aria-label="Close">×</button>
+  <button id="lbP" aria-label="Previous">‹</button>
+  <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button id="lbN" aria-label="Next">›</button>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
